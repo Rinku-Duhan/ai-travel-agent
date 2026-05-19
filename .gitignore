@@ -1,0 +1,15 @@
+# Security: Ignore environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# If you have specific secret files
+secrets.json
+*.pem
+*.key
+
+# Common Python/Streamlit ignores
+__pycache__/
+*.py[cod]
+venv/
+.streamlit/config.toml
